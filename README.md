@@ -1,0 +1,3 @@
+//Takes a bit of time but...download the script and compile and run  swiftc BigNet.swift -o BigNet.exe 
+.\BigNet.exe
+it does simple operations addition for example pretty well...
